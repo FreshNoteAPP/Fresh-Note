@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#1bc993" />
+  <meta name="description" content="FreshNote — Kelola bahan makanan dan pantau masa kadaluarsa dengan mudah." />
+
+  <title>FreshNote</title>
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- App script (module) -->
+  <script type="module" src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <img src="assets/logo.png" alt="FreshNote" class="brand-logo" />
+        <div class="brand-copy">
+          <strong>FRESH NOTE</strong>
+          <span>Arsip bahan & pengingat masa habis</span>
+        </div>
+      </div>
+      <button class="icon-btn" id="notifyIconBtn" aria-label="Aktifkan notifikasi">🔔</button>
+    </header>
+
+    <!-- Page content -->
+    <main id="root"></main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav" id="bottomNav" aria-label="Navigasi utama">
+      <button class="nav-item active" data-nav="home"    aria-label="Beranda">🏠</button>
+      <button class="nav-item"        data-nav="saved"   aria-label="Pengingat Saya">📋</button>
+      <button class="nav-item"        data-nav="profile" aria-label="Profil">👤</button>
+    </nav>
+
+  </div>
+
+  <!-- Modal container -->
+  <div id="modalHost"></div>
+</body>
+</html>
